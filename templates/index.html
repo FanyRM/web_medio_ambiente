@@ -1,0 +1,235 @@
+{% extends "base.html" %} {% block content %}
+
+<!-- HERO SECTION - Pantalla completa con overlay verde -->
+<section class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-title" data-aos="fade-up">El Medio Ambiente</h1>
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+      Nuestro hogar, nuestra responsabilidad
+    </p>
+    <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="400">
+      <i class="bi bi-chevron-down"></i>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: ¿Qué es el Medio Ambiente? -->
+<section class="content-section py-5">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+        <div class="section-badge">Concepto Fundamental</div>
+        <h2 class="section-title mb-4">¿Qué es el Medio Ambiente?</h2>
+        <p class="section-text">
+          El medio ambiente es el sistema complejo de elementos naturales,
+          artificiales y sociales que interactúan en un espacio y tiempo
+          determinados. Incluye todo lo que nos rodea: el aire que respiramos,
+          el agua que bebemos, los suelos que cultivan nuestros alimentos, y
+          todos los seres vivos que comparten este planeta con nosotros.
+        </p>
+        <p class="section-text">
+          Es el entorno en el que se desarrolla la vida, un sistema dinámico en
+          constante cambio donde cada elemento desempeña un papel crucial para
+          mantener el equilibrio necesario para nuestra supervivencia.
+        </p>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="image-container">
+          <img
+            src="{{ url_for('static', filename='images/ambiente.jpg') }}"
+            alt="Naturaleza prístina"
+            class="img-fluid rounded-4 shadow-lg"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: Importancia del Medio Ambiente -->
+<section class="importance-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-badge mx-auto">Vital para la Vida</div>
+      <h2 class="section-title mt-3">¿Por qué es tan Importante?</h2>
+      <p class="lead text-muted">
+        El medio ambiente es la base de todo lo que somos y tenemos
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Tarjeta 1 -->
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="importance-card">
+          <div class="card-icon">
+            <i class="bi bi-lungs-fill"></i>
+          </div>
+          <h4>Aire Puro</h4>
+          <p>
+            Los bosques y océanos generan el oxígeno que respiramos y purifican
+            el aire que nos mantiene vivos.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="importance-card">
+          <div class="card-icon">
+            <i class="bi bi-droplet-fill"></i>
+          </div>
+          <h4>Agua Potable</h4>
+          <p>
+            Los ecosistemas naturales filtran y purifican el agua, recurso
+            esencial para la vida de todos los seres.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="importance-card">
+          <div class="card-icon">
+            <i class="bi bi-basket-fill"></i>
+          </div>
+          <h4>Alimentos</h4>
+          <p>
+            La tierra fértil, polinizadores y clima estable nos proporcionan los
+            alimentos que necesitamos.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 4 -->
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+        <div class="importance-card">
+          <div class="card-icon">
+            <i class="bi bi-shield-fill-check"></i>
+          </div>
+          <h4>Protección</h4>
+          <p>
+            Los ecosistemas nos protegen de desastres naturales, regulan el
+            clima y mantienen la biodiversidad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: Datos Impactantes -->
+<section class="stats-section py-5">
+  <div class="stats-overlay"></div>
+  <div class="container position-relative">
+    <div class="row text-center text-white">
+      <div
+        class="col-md-3 mb-4 mb-md-0"
+        data-aos="zoom-in"
+        data-aos-delay="100"
+      >
+        <div class="stat-item">
+          <h3 class="stat-number">8.7M</h3>
+          <p class="stat-label">Especies en el planeta</p>
+        </div>
+      </div>
+      <div
+        class="col-md-3 mb-4 mb-md-0"
+        data-aos="zoom-in"
+        data-aos-delay="200"
+      >
+        <div class="stat-item">
+          <h3 class="stat-number">71%</h3>
+          <p class="stat-label">Del planeta es agua</p>
+        </div>
+      </div>
+      <div
+        class="col-md-3 mb-4 mb-md-0"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+        <div class="stat-item">
+          <h3 class="stat-number">20%</h3>
+          <p class="stat-label">Del oxígeno lo produce la Amazonía</p>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="stat-item">
+          <h3 class="stat-number">1M</h3>
+          <p class="stat-label">Especies en riesgo de extinción</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: Nuestro Compromiso -->
+<section class="commitment-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+        <div class="commitment-image">
+          <img
+            src="{{ url_for('static', filename='images/compromiso.jpg') }}"
+            alt="Compromiso ambiental"
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="section-badge">Acción Necesaria</div>
+        <h2 class="section-title mb-4">El Momento de Actuar es Ahora</h2>
+        <p class="section-text mb-4">
+          Cada decisión que tomamos impacta nuestro entorno. Desde las pequeñas
+          acciones cotidianas hasta las grandes decisiones políticas y
+          empresariales, todas influyen en el futuro de nuestro planeta.
+        </p>
+
+        <div class="commitment-list">
+          <div class="commitment-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Proteger y restaurar ecosistemas naturales</span>
+          </div>
+          <div class="commitment-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Reducir emisiones de gases de efecto invernadero</span>
+          </div>
+          <div class="commitment-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Promover energías renovables y sostenibles</span>
+          </div>
+          <div class="commitment-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Educar y concientizar sobre el cuidado ambiental</span>
+          </div>
+          <div class="commitment-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Consumir de manera responsable y sostenible</span>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <a href="/tres-r" class="btn btn-custom-primary me-3">
+            Aprende las 3 R <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+          <a href="/futuro" class="btn btn-custom-outline">
+            Piensa en el futuro
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100,
+  });
+</script>
+
+{% endblock %}

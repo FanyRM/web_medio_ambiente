@@ -1,0 +1,478 @@
+{% extends "base.html" %} {% block content %}
+
+<!-- HERO SECTION LAS 3 R -->
+<section class="hero-section-secondary hero-tres-r">
+  <div class="hero-overlay-secondary"></div>
+  <div class="hero-content">
+    <div class="section-badge" data-aos="fade-up">Economía Circular</div>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">Las 3 R</h1>
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+      Reducir • Reutilizar • Reciclar
+    </p>
+  </div>
+</section>
+
+<!-- BREADCRUMB -->
+<div class="container mt-4">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      {% for item in breadcrumb %}
+      <li class="breadcrumb-item">{{ item }}</li>
+      {% endfor %}
+    </ol>
+  </nav>
+</div>
+
+<!-- SECCIÓN: INTRODUCCIÓN -->
+<section class="content-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">¿Qué son las 3 R?</h2>
+      <p class="lead text-muted">
+        Un principio fundamental para el cuidado del medio ambiente y la
+        sostenibilidad
+      </p>
+    </div>
+
+    <div class="row align-items-center mb-5">
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+        <p class="section-text">
+          Las <strong>3 R</strong> (Reducir, Reutilizar y Reciclar) son una
+          regla sencilla pero poderosa para minimizar nuestro impacto ambiental.
+          Este concepto promueve el consumo responsable y la gestión adecuada de
+          residuos, ayudando a conservar recursos naturales y reducir la
+          contaminación.
+        </p>
+        <p class="section-text">
+          Implementar las 3 R en nuestra vida diaria no solo beneficia al
+          planeta, sino que también puede ahorrar dinero, fomentar la
+          creatividad y promover un estilo de vida más consciente y sostenible.
+        </p>
+        <div class="info-box mt-4">
+          <i class="bi bi-lightbulb-fill"></i>
+          <div>
+            <h5>Dato Importante</h5>
+            <p>
+              Si todos aplicáramos las 3 R, podríamos reducir hasta un 75% de
+              los residuos que terminan en vertederos y océanos.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="image-container">
+          <img
+            src="{{ url_for('static', filename='images/reciclaje.jpg') }}"
+            alt="Las 3 R del reciclaje"
+            class="img-fluid rounded-4 shadow-lg"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: LAS 3 R DETALLADAS -->
+<section class="tres-r-section py-5">
+  <div class="container">
+    <!-- REDUCIR -->
+    <div class="r-card reducir-card" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-lg-4 text-center mb-4 mb-lg-0">
+          <div class="r-number">1</div>
+          <div class="r-icon">
+            <i class="bi bi-dash-circle-fill"></i>
+          </div>
+          <h3 class="r-title">REDUCIR</h3>
+          <p class="r-subtitle">La más importante de las 3 R</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="r-content">
+            <h4>Consumir Menos, Vivir Mejor</h4>
+            <p>
+              Reducir significa disminuir la cantidad de productos que
+              consumimos y los residuos que generamos. Es la R más importante
+              porque ataca el problema desde su raíz:
+              <strong>si no lo compramos, no tendremos que desecharlo</strong>.
+            </p>
+
+            <h5 class="mt-4">
+              <i class="bi bi-check2-circle"></i> ¿Cómo reducir?
+            </h5>
+            <div class="row g-3 mt-2">
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-bag-x-fill"></i>
+                  <div>
+                    <strong>Evita plásticos de un solo uso</strong>
+                    <p>
+                      Lleva tus propias bolsas, botellas y contenedores
+                      reutilizables
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-cart-dash-fill"></i>
+                  <div>
+                    <strong>Compra solo lo necesario</strong>
+                    <p>Planifica tus compras y evita el consumismo impulsivo</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <strong>Elige productos con menos empaque</strong>
+                    <p>
+                      Prefiere productos a granel o con empaques biodegradables
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-droplet-half"></i>
+                  <div>
+                    <strong>Ahorra recursos</strong>
+                    <p>
+                      Reduce el consumo de agua, electricidad y combustibles
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="impact-box mt-4">
+              <strong>💡 Impacto:</strong> Si reduces tu consumo un 25%, puedes
+              ahorrar hasta $200 al mes y evitar generar 50kg de basura.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REUTILIZAR -->
+    <div class="r-card reutilizar-card" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-lg-8 order-lg-1 order-2">
+          <div class="r-content">
+            <h4>Dale una Segunda Vida</h4>
+            <p>
+              Reutilizar consiste en volver a usar un producto o darle un nuevo
+              propósito antes de desecharlo. Esto extiende la vida útil de los
+              objetos y reduce la necesidad de fabricar nuevos productos,
+              <strong>ahorrando energía y recursos</strong>.
+            </p>
+
+            <h5 class="mt-4">
+              <i class="bi bi-check2-circle"></i> ¿Cómo reutilizar?
+            </h5>
+            <div class="row g-3 mt-2">
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-arrow-repeat"></i>
+                  <div>
+                    <strong>Repara antes de tirar</strong>
+                    <p>
+                      Arregla ropa, electrodomésticos y muebles en lugar de
+                      reemplazarlos
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-gift-fill"></i>
+                  <div>
+                    <strong>Dona lo que no uses</strong>
+                    <p>
+                      Ropa, libros, juguetes y muebles pueden ser útiles para
+                      otros
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-palette-fill"></i>
+                  <div>
+                    <strong>Creatividad y DIY</strong>
+                    <p>
+                      Transforma objetos viejos en decoración o nuevos
+                      utensilios
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tip-card">
+                  <i class="bi bi-cup-straw"></i>
+                  <div>
+                    <strong>Usa contenedores reutilizables</strong>
+                    <p>Frascos de vidrio para almacenar, botellas para agua</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="impact-box mt-4">
+              <strong>💡 Impacto:</strong> Reutilizar una botella 10 veces evita
+              la fabricación de 9 botellas nuevas, ahorrando petróleo y energía.
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center mb-4 mb-lg-0 order-lg-2 order-1">
+          <div class="r-number">2</div>
+          <div class="r-icon">
+            <i class="bi bi-arrow-repeat"></i>
+          </div>
+          <h3 class="r-title">REUTILIZAR</h3>
+          <p class="r-subtitle">Creatividad y ahorro</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RECICLAR -->
+    <div class="r-card reciclar-card" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-lg-4 text-center mb-4 mb-lg-0">
+          <div class="r-number">3</div>
+          <div class="r-icon">
+            <i class="bi bi-recycle"></i>
+          </div>
+          <h3 class="r-title">RECICLAR</h3>
+          <p class="r-subtitle">Transformar residuos</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="r-content">
+            <h4>Convierte Residuos en Recursos</h4>
+            <p>
+              Reciclar es procesar materiales usados para crear nuevos
+              productos. Aunque es importante, es la última opción porque
+              requiere energía y recursos.
+              <strong>Siempre es mejor reducir y reutilizar primero</strong>.
+            </p>
+
+            <h5 class="mt-4">
+              <i class="bi bi-check2-circle"></i> ¿Qué puedes reciclar?
+            </h5>
+            <div class="recycling-types mt-3">
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #4285f4">
+                  <i class="bi bi-file-earmark-text"></i>
+                </div>
+                <strong>Papel y Cartón</strong>
+                <p>Periódicos, cajas, revistas</p>
+              </div>
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #fbbc04">
+                  <i class="bi bi-cup"></i>
+                </div>
+                <strong>Plástico</strong>
+                <p>Botellas, envases (verifica el número)</p>
+              </div>
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #34a853">
+                  <i class="bi bi-cup-hot-fill"></i>
+                </div>
+                <strong>Vidrio</strong>
+                <p>Botellas, frascos, envases</p>
+              </div>
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #ea4335">
+                  <i class="bi bi-box"></i>
+                </div>
+                <strong>Metales</strong>
+                <p>Latas de aluminio, acero</p>
+              </div>
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #8b4513">
+                  <i class="bi bi-egg-fill"></i>
+                </div>
+                <strong>Orgánicos</strong>
+                <p>Compostaje de restos de comida</p>
+              </div>
+              <div class="recycle-item">
+                <div class="recycle-icon" style="background: #9c27b0">
+                  <i class="bi bi-laptop"></i>
+                </div>
+                <strong>Electrónicos</strong>
+                <p>Celulares, computadoras, pilas</p>
+              </div>
+            </div>
+
+            <div class="impact-box mt-4">
+              <strong>💡 Impacto:</strong> Reciclar 1 tonelada de papel salva 17
+              árboles, ahorra 26,000 litros de agua y evita 1,440 litros de
+              petróleo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: ORDEN DE PRIORIDAD -->
+<section class="priority-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Orden de Prioridad</h2>
+      <p class="lead text-muted">
+        No todas las R son iguales: ¡el orden importa!
+      </p>
+    </div>
+
+    <div class="priority-pyramid" data-aos="zoom-in">
+      <div class="pyramid-level level-1">
+        <div class="level-content">
+          <span class="level-number">1°</span>
+          <h4>REDUCIR</h4>
+          <p>Lo más efectivo</p>
+        </div>
+      </div>
+      <div class="pyramid-level level-2">
+        <div class="level-content">
+          <span class="level-number">2°</span>
+          <h4>REUTILIZAR</h4>
+          <p>Muy efectivo</p>
+        </div>
+      </div>
+      <div class="pyramid-level level-3">
+        <div class="level-content">
+          <span class="level-number">3°</span>
+          <h4>RECICLAR</h4>
+          <p>Bueno, pero último recurso</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="priority-explanation">
+          <h5><i class="bi bi-1-circle-fill"></i> Reducir es #1</h5>
+          <p>
+            Porque evita el problema desde el origen. Si no lo compras, no hay
+            desperdicio.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="priority-explanation">
+          <h5><i class="bi bi-2-circle-fill"></i> Reutilizar es #2</h5>
+          <p>
+            Porque usa menos energía que producir algo nuevo. Alarga la vida
+            útil de los objetos.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="priority-explanation">
+          <h5><i class="bi bi-3-circle-fill"></i> Reciclar es #3</h5>
+          <p>
+            Aunque importante, requiere energía y no todos los materiales se
+            pueden reciclar al 100%.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: BENEFICIOS -->
+<section class="benefits-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Beneficios de Aplicar las 3 R</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="benefit-card">
+          <i class="bi bi-tree-fill"></i>
+          <h5>Ambiental</h5>
+          <ul>
+            <li>Menos contaminación</li>
+            <li>Conservación de recursos</li>
+            <li>Protección de ecosistemas</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="benefit-card">
+          <i class="bi bi-piggy-bank-fill"></i>
+          <h5>Económico</h5>
+          <ul>
+            <li>Ahorro de dinero</li>
+            <li>Menor gasto en basura</li>
+            <li>Nuevos empleos verdes</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="benefit-card">
+          <i class="bi bi-heart-pulse-fill"></i>
+          <h5>Social</h5>
+          <ul>
+            <li>Comunidades más limpias</li>
+            <li>Mejor calidad de vida</li>
+            <li>Conciencia colectiva</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+        <div class="benefit-card">
+          <i class="bi bi-person-hearts"></i>
+          <h5>Personal</h5>
+          <ul>
+            <li>Satisfacción personal</li>
+            <li>Estilo de vida consciente</li>
+            <li>Buen ejemplo a otros</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-tres-r py-5">
+  <div class="container text-center text-white">
+    <h2 class="display-5 fw-bold mb-4" data-aos="fade-up">¡Empieza Hoy!</h2>
+    <p class="lead mb-4" data-aos="fade-up" data-aos-delay="100">
+      Cada pequeña acción cuenta. Elige una de las 3 R y comienza tu cambio
+      hacia un estilo de vida más sostenible.
+    </p>
+    <div
+      class="d-flex flex-wrap justify-content-center gap-3"
+      data-aos="fade-up"
+      data-aos-delay="200"
+    >
+      <a href="/futuro" class="btn btn-custom-primary btn-lg">
+        <i class="bi bi-tree-fill me-2"></i>Ver Futuro del Planeta
+      </a>
+      <a href="/sistema-ambiental" class="btn btn-custom-outline-white btn-lg">
+        <i class="bi bi-gear-fill me-2"></i>Sistemas de Gestión
+      </a>
+      <a href="/" class="btn btn-custom-outline-white btn-lg">
+        <i class="bi bi-house-fill me-2"></i>Volver al Inicio
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100,
+  });
+</script>
+
+{% endblock %}

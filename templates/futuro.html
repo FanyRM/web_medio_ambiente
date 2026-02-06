@@ -1,0 +1,448 @@
+{% extends "base.html" %} {% block content %}
+
+<!-- HERO SECTION FUTURO -->
+<section class="hero-section-secondary">
+  <div class="hero-overlay-secondary"></div>
+  <div class="hero-content">
+    <div class="section-badge" data-aos="fade-up">Visión de Futuro</div>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+      El Planeta que Dejaremos
+    </h1>
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+      Nuestras acciones de hoy moldean el mundo de mañana
+    </p>
+  </div>
+</section>
+
+<!-- BREADCRUMB -->
+<div class="container mt-4">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      {% for item in breadcrumb %}
+      <li class="breadcrumb-item">{{ item }}</li>
+      {% endfor %}
+    </ol>
+  </nav>
+</div>
+
+<!-- SECCIÓN: INTRODUCCIÓN -->
+<section class="content-section py-5">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+        <h2 class="section-title mb-4">El Legado que Construimos Hoy</h2>
+        <p class="section-text">
+          Cada decisión que tomamos, cada acción que realizamos, deja una huella
+          imborrable en el planeta. Las futuras generaciones heredarán el mundo
+          que estamos creando ahora, con todos sus recursos, su biodiversidad y
+          sus desafíos ambientales.
+        </p>
+        <p class="section-text">
+          No se trata solo de preservar la naturaleza; se trata de garantizar
+          que nuestros hijos, nietos y las generaciones venideras puedan
+          disfrutar de un planeta saludable, con aire limpio, agua potable,
+          biodiversidad rica y ecosistemas equilibrados.
+        </p>
+        <div class="quote-box mt-4">
+          <i class="bi bi-quote quote-icon"></i>
+          <p class="quote-text">
+            "No heredamos la Tierra de nuestros ancestros, la tomamos prestada
+            de nuestros hijos."
+          </p>
+          <p class="quote-author">- Proverbio Nativo Americano</p>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="image-container">
+          <img
+            src="{{ url_for('static', filename='images/futuro.jpg') }}"
+            alt="Futuro del planeta"
+            class="img-fluid rounded-4 shadow-lg"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: ESCENARIOS FUTUROS -->
+<section class="scenarios-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Dos Caminos Posibles</h2>
+      <p class="lead text-muted">
+        El futuro no está escrito. Depende de nosotros.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Escenario Negativo -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="scenario-card scenario-negative">
+          <div class="scenario-icon">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+          </div>
+          <h3 class="scenario-title">Si No Actuamos</h3>
+          <ul class="scenario-list">
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Aumento de temperatura:</strong> Incremento de 2-3°C
+                provocando eventos climáticos extremos más frecuentes</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Pérdida de biodiversidad:</strong> Extinción masiva de
+                especies, afectando la cadena alimentaria global</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Escasez de agua:</strong> Millones de personas sin
+                acceso a agua potable segura</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Desertificación:</strong> Pérdida de tierras fértiles y
+                aumento del hambre mundial</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Océanos contaminados:</strong> Acidificación y
+                contaminación por plásticos destruyendo ecosistemas
+                marinos</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-x-circle-fill"></i>
+              <span
+                ><strong>Migraciones masivas:</strong> Desplazamiento de
+                poblaciones debido a condiciones inhabitables</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Escenario Positivo -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="scenario-card scenario-positive">
+          <div class="scenario-icon">
+            <i class="bi bi-check-circle-fill"></i>
+          </div>
+          <h3 class="scenario-title">Si Actuamos Ahora</h3>
+          <ul class="scenario-list">
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Clima estable:</strong> Limitación del calentamiento a
+                1.5°C con condiciones predecibles</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Biodiversidad protegida:</strong> Ecosistemas
+                saludables y especies prosperando en sus hábitats</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Agua abundante:</strong> Sistemas de gestión eficientes
+                garantizando acceso universal</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Agricultura sostenible:</strong> Prácticas
+                regenerativas asegurando alimentos para todos</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Océanos limpios:</strong> Eliminación de plásticos y
+                recuperación de arrecifes de coral</span
+              >
+            </li>
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              <span
+                ><strong>Energía limpia:</strong> 100% renovable, eliminando
+                emisiones de carbono</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: TIMELINE -->
+<section class="timeline-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">El Tiempo Corre</h2>
+      <p class="lead text-muted">
+        Los próximos años son decisivos para el futuro del planeta
+      </p>
+    </div>
+
+    <div class="timeline">
+      <!-- 2030 -->
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-marker">2030</div>
+        <div class="timeline-content">
+          <h4>Meta Inmediata</h4>
+          <p>
+            Reducir las emisiones de CO₂ en un 45% respecto a 2010. Expansión
+            masiva de energías renovables y movilidad eléctrica.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">Energías Renovables</span>
+            <span class="tag">Transporte Limpio</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2040 -->
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-marker">2040</div>
+        <div class="timeline-content">
+          <h4>Transición Avanzada</h4>
+          <p>
+            70% de la energía mundial proveniente de fuentes renovables.
+            Eliminación progresiva de combustibles fósiles. Reforestación
+            masiva.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">Descarbonización</span>
+            <span class="tag">Reforestación</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2050 -->
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-marker">2050</div>
+        <div class="timeline-content">
+          <h4>Neutralidad de Carbono</h4>
+          <p>
+            Cero emisiones netas. Economía circular completamente implementada.
+            Restauración de ecosistemas degradados.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">Cero Emisiones</span>
+            <span class="tag">Economía Circular</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2100 -->
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-marker">2100</div>
+        <div class="timeline-content">
+          <h4>Planeta Regenerado</h4>
+          <p>
+            Ecosistemas prósperos y equilibrados. Tecnologías limpias en todas
+            las industrias. Sociedad en armonía con la naturaleza.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">Regeneración</span>
+            <span class="tag">Armonía</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: GENERACIONES FUTURAS -->
+<section class="generations-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+        <div class="generation-image">
+          <img
+            src="{{ url_for('static', filename='images/generaciones.jpg') }}"
+            alt="Generaciones futuras"
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="section-badge">Pensando en el Mañana</div>
+        <h2 class="section-title mb-4">¿Qué Mundo Queremos Dejar?</h2>
+
+        <div class="generation-cards">
+          <div class="gen-card">
+            <div class="gen-icon">👶</div>
+            <div class="gen-content">
+              <h5>Los que nacen hoy</h5>
+              <p>
+                Vivirán hasta 2100. Experimentarán la totalidad del cambio
+                climático que causemos ahora.
+              </p>
+            </div>
+          </div>
+
+          <div class="gen-card">
+            <div class="gen-icon">🧒</div>
+            <div class="gen-content">
+              <h5>Nuestros hijos</h5>
+              <p>
+                Enfrentarán las consecuencias de nuestras decisiones. Merecen un
+                planeta habitable.
+              </p>
+            </div>
+          </div>
+
+          <div class="gen-card">
+            <div class="gen-icon">👨‍👩‍👧‍👦</div>
+            <div class="gen-content">
+              <h5>Las próximas generaciones</h5>
+              <p>
+                Dependen de nosotros para heredar un mundo con recursos y
+                oportunidades.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="responsibility-box mt-4">
+          <h5>
+            <i class="bi bi-heart-fill text-danger me-2"></i>Nuestra
+            Responsabilidad
+          </h5>
+          <p>
+            Somos la generación que decidirá el destino del planeta. Tenemos el
+            conocimiento, la tecnología y los recursos para hacer la diferencia.
+            La pregunta es:
+            <strong>¿tenemos la voluntad?</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: ACCIONES CONCRETAS -->
+<section class="actions-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Lo Que Podemos Hacer</h2>
+      <p class="lead text-muted">
+        Cada acción cuenta. Cada persona puede contribuir.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Nivel Individual -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="action-card">
+          <div class="action-header">
+            <i class="bi bi-person-fill"></i>
+            <h4>Nivel Individual</h4>
+          </div>
+          <ul class="action-list">
+            <li>Reduce tu consumo de plástico</li>
+            <li>Usa transporte público o bicicleta</li>
+            <li>Consume productos locales y de temporada</li>
+            <li>Ahorra energía en casa</li>
+            <li>Separa y recicla tus residuos</li>
+            <li>Planta árboles y crea espacios verdes</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Nivel Comunitario -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="action-card">
+          <div class="action-header">
+            <i class="bi bi-people-fill"></i>
+            <h4>Nivel Comunitario</h4>
+          </div>
+          <ul class="action-list">
+            <li>Organiza jornadas de limpieza</li>
+            <li>Promueve huertos urbanos</li>
+            <li>Educa a otros sobre el medio ambiente</li>
+            <li>Apoya negocios sostenibles locales</li>
+            <li>Participa en grupos ambientalistas</li>
+            <li>Impulsa proyectos verdes en tu zona</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Nivel Global -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="action-card">
+          <div class="action-header">
+            <i class="bi bi-globe-americas"></i>
+            <h4>Nivel Global</h4>
+          </div>
+          <ul class="action-list">
+            <li>Vota por políticos pro-ambiente</li>
+            <li>Apoya organizaciones ambientales</li>
+            <li>Firma peticiones para políticas verdes</li>
+            <li>Presiona a empresas contaminantes</li>
+            <li>Difunde información científica</li>
+            <li>Exige acción climática urgente</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION FINAL -->
+<section class="cta-section py-5">
+  <div class="cta-overlay"></div>
+  <div class="container position-relative">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center text-white" data-aos="zoom-in">
+        <h2 class="display-4 fw-bold mb-4">El Futuro Comienza Hoy</h2>
+        <p class="lead mb-4">
+          No esperemos a mañana. Cada día que pasa sin acción es un día perdido
+          para el planeta y las futuras generaciones.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="/tres-r" class="btn btn-custom-primary btn-lg">
+            <i class="bi bi-recycle me-2"></i>Aprende las 3 R
+          </a>
+          <a
+            href="/sistema-ambiental"
+            class="btn btn-custom-outline-white btn-lg"
+          >
+            <i class="bi bi-gear-fill me-2"></i>Sistemas de Gestión
+          </a>
+          <a href="/" class="btn btn-custom-outline-white btn-lg">
+            <i class="bi bi-house-fill me-2"></i>Volver al Inicio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100,
+  });
+</script>
+
+{% endblock %}

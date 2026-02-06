@@ -1,0 +1,552 @@
+{% extends "base.html" %} {% block content %}
+
+<!-- HERO SECTION SISTEMA -->
+<section class="hero-section-secondary hero-sistema">
+  <div class="hero-overlay-secondary"></div>
+  <div class="hero-content">
+    <div class="section-badge" data-aos="fade-up">Gestión Empresarial</div>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+      Sistema de Gestión Ambiental
+    </h1>
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+      Organizaciones responsables con el planeta
+    </p>
+  </div>
+</section>
+
+<!-- BREADCRUMB -->
+<div class="container mt-4">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      {% for item in breadcrumb %}
+      <li class="breadcrumb-item">{{ item }}</li>
+      {% endfor %}
+    </ol>
+  </nav>
+</div>
+
+<!-- SECCIÓN: ¿QUÉ ES UN SGA? -->
+<section class="content-section py-5">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+        <div class="section-badge">Concepto</div>
+        <h2 class="section-title mb-4">
+          ¿Qué es un Sistema de Gestión Ambiental?
+        </h2>
+        <p class="section-text">
+          Un <strong>Sistema de Gestión Ambiental (SGA)</strong> es un conjunto
+          de políticas, procedimientos, prácticas y herramientas que una
+          organización implementa para
+          <strong>gestionar y minimizar su impacto en el medio ambiente</strong
+          >.
+        </p>
+        <p class="section-text">
+          Es un marco estructurado que permite a las empresas y organizaciones
+          identificar, controlar y mejorar continuamente sus aspectos
+          ambientales, asegurando el cumplimiento de normativas ecológicas y
+          promoviendo prácticas sostenibles.
+        </p>
+        <div class="highlight-box mt-4">
+          <i class="bi bi-patch-check-fill"></i>
+          <div>
+            <h5>ISO 14001</h5>
+            <p>
+              Es la norma internacional más reconocida para Sistemas de Gestión
+              Ambiental, proporcionando un marco estandarizado para que las
+              organizaciones gestionen sus responsabilidades ambientales.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="image-container">
+          <img
+            src="{{ url_for('static', filename='images/sistema.jpg') }}"
+            alt="Sistema de Gestión Ambiental"
+            class="img-fluid rounded-4 shadow-lg"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: OBJETIVOS DEL SGA -->
+<section class="objectives-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Objetivos de un SGA</h2>
+      <p class="lead text-muted">
+        ¿Para qué implementar un Sistema de Gestión Ambiental?
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-bullseye"></i>
+          </div>
+          <h4>Minimizar el Impacto</h4>
+          <p>
+            Reducir emisiones, residuos y contaminación generada por las
+            operaciones de la organización.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-clipboard-check-fill"></i>
+          </div>
+          <h4>Cumplir Normativas</h4>
+          <p>
+            Asegurar el cumplimiento de leyes y regulaciones ambientales locales
+            e internacionales.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-arrow-clockwise"></i>
+          </div>
+          <h4>Mejora Continua</h4>
+          <p>
+            Promover la optimización constante de procesos para ser más
+            eficientes y sostenibles.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-cash-coin"></i>
+          </div>
+          <h4>Ahorrar Recursos</h4>
+          <p>
+            Optimizar el uso de energía, agua y materias primas, reduciendo
+            costos operativos.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-people-fill"></i>
+          </div>
+          <h4>Imagen Corporativa</h4>
+          <p>
+            Mejorar la reputación ante clientes, inversores y comunidad como
+            empresa responsable.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="objective-card">
+          <div class="objective-icon">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h4>Prevenir Riesgos</h4>
+          <p>
+            Identificar y mitigar riesgos ambientales antes de que se conviertan
+            en problemas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: CICLO PDCA -->
+<section class="pdca-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">
+        Ciclo PDCA (Planificar-Hacer-Verificar-Actuar)
+      </h2>
+      <p class="lead text-muted">
+        El corazón de todo Sistema de Gestión Ambiental
+      </p>
+    </div>
+
+    <div class="pdca-diagram" data-aos="zoom-in">
+      <div class="pdca-circle">
+        <div class="pdca-item pdca-plan">
+          <div class="pdca-number">1</div>
+          <h4>PLAN</h4>
+          <p>Planificar</p>
+        </div>
+        <div class="pdca-item pdca-do">
+          <div class="pdca-number">2</div>
+          <h4>DO</h4>
+          <p>Hacer</p>
+        </div>
+        <div class="pdca-item pdca-check">
+          <div class="pdca-number">3</div>
+          <h4>CHECK</h4>
+          <p>Verificar</p>
+        </div>
+        <div class="pdca-item pdca-act">
+          <div class="pdca-number">4</div>
+          <h4>ACT</h4>
+          <p>Actuar</p>
+        </div>
+        <div class="pdca-center">
+          <i class="bi bi-arrow-clockwise"></i>
+          <span>Mejora Continua</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 g-4">
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="pdca-explanation plan-exp">
+          <h5><i class="bi bi-clipboard-data"></i> 1. PLANIFICAR (Plan)</h5>
+          <ul>
+            <li>Identificar aspectos e impactos ambientales</li>
+            <li>Establecer objetivos y metas ambientales</li>
+            <li>Definir políticas ambientales de la organización</li>
+            <li>Crear planes de acción y programas</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="pdca-explanation do-exp">
+          <h5><i class="bi bi-gear-fill"></i> 2. HACER (Do)</h5>
+          <ul>
+            <li>Implementar los planes y procedimientos</li>
+            <li>Asignar recursos y responsabilidades</li>
+            <li>Capacitar al personal en prácticas ambientales</li>
+            <li>Ejecutar las acciones planificadas</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="pdca-explanation check-exp">
+          <h5><i class="bi bi-graph-up-arrow"></i> 3. VERIFICAR (Check)</h5>
+          <ul>
+            <li>Monitorear y medir el desempeño ambiental</li>
+            <li>Realizar auditorías internas</li>
+            <li>Evaluar el cumplimiento de objetivos</li>
+            <li>Revisar indicadores y métricas clave</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="pdca-explanation act-exp">
+          <h5><i class="bi bi-lightning-fill"></i> 4. ACTUAR (Act)</h5>
+          <ul>
+            <li>Corregir desviaciones y no conformidades</li>
+            <li>Implementar acciones de mejora</li>
+            <li>Actualizar políticas y procedimientos</li>
+            <li>Reiniciar el ciclo con nuevos objetivos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: COMPONENTES DEL SGA -->
+<section class="components-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Componentes Clave de un SGA</h2>
+    </div>
+
+    <div class="components-grid">
+      <div class="component-card" data-aos="flip-left" data-aos-delay="100">
+        <div class="component-icon">
+          <i class="bi bi-file-text-fill"></i>
+        </div>
+        <h5>Política Ambiental</h5>
+        <p>
+          Declaración de compromiso con la protección ambiental y mejora
+          continua.
+        </p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="200">
+        <div class="component-icon">
+          <i class="bi bi-search"></i>
+        </div>
+        <h5>Identificación de Aspectos</h5>
+        <p>Análisis de actividades que impactan el medio ambiente.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="300">
+        <div class="component-icon">
+          <i class="bi bi-bookmark-check-fill"></i>
+        </div>
+        <h5>Objetivos y Metas</h5>
+        <p>
+          Resultados ambientales específicos que la organización se compromete a
+          lograr.
+        </p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="400">
+        <div class="component-icon">
+          <i class="bi bi-book-fill"></i>
+        </div>
+        <h5>Programas de Gestión</h5>
+        <p>Planes detallados con acciones, responsables y plazos.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="100">
+        <div class="component-icon">
+          <i class="bi bi-person-workspace"></i>
+        </div>
+        <h5>Capacitación</h5>
+        <p>Formación continua del personal en prácticas ambientales.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="200">
+        <div class="component-icon">
+          <i class="bi bi-chat-dots-fill"></i>
+        </div>
+        <h5>Comunicación</h5>
+        <p>Interna y externa sobre el desempeño ambiental.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="300">
+        <div class="component-icon">
+          <i class="bi bi-file-earmark-ruled-fill"></i>
+        </div>
+        <h5>Documentación</h5>
+        <p>Registros, procedimientos y evidencias del sistema.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="400">
+        <div class="component-icon">
+          <i class="bi bi-clipboard2-check-fill"></i>
+        </div>
+        <h5>Auditorías</h5>
+        <p>Evaluaciones periódicas del funcionamiento del SGA.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="100">
+        <div class="component-icon">
+          <i class="bi bi-exclamation-triangle-fill"></i>
+        </div>
+        <h5>No Conformidades</h5>
+        <p>Identificación y corrección de incumplimientos.</p>
+      </div>
+
+      <div class="component-card" data-aos="flip-left" data-aos-delay="200">
+        <div class="component-icon">
+          <i class="bi bi-arrow-up-circle-fill"></i>
+        </div>
+        <h5>Mejora Continua</h5>
+        <p>Búsqueda constante de optimización del desempeño.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: BENEFICIOS -->
+<section class="sga-benefits-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+        <h2 class="section-title mb-4">Beneficios de Implementar un SGA</h2>
+        <p class="section-text">
+          Las organizaciones que implementan Sistemas de Gestión Ambiental no
+          solo contribuyen a la protección del planeta, sino que también
+          obtienen ventajas competitivas significativas.
+        </p>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="benefits-list">
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Reducción de costos</strong>
+              <p>
+                Menor consumo de energía, agua y materiales = ahorro económico
+              </p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Cumplimiento legal</strong>
+              <p>Evita multas y sanciones por incumplimiento de normativas</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Ventaja competitiva</strong>
+              <p>Diferenciación en el mercado y acceso a nuevos clientes</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Mejor reputación</strong>
+              <p>Imagen positiva ante stakeholders y la sociedad</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Motivación del personal</strong>
+              <p>Empleados orgullosos de trabajar en empresa responsable</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <strong>Acceso a mercados internacionales</strong>
+              <p>Certificaciones requeridas para exportar a ciertos países</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: PASOS PARA IMPLEMENTAR -->
+<section class="implementation-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Pasos para Implementar un SGA</h2>
+      <p class="lead text-muted">Guía práctica para organizaciones</p>
+    </div>
+
+    <div class="steps-container">
+      <div class="step-card" data-aos="fade-right">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h5>Compromiso de la Dirección</h5>
+          <p>
+            La alta dirección debe comprometerse y asignar recursos para el SGA.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-left">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h5>Revisión Ambiental Inicial</h5>
+          <p>
+            Evaluar la situación actual: consumos, emisiones, residuos,
+            cumplimiento legal.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-right">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h5>Definir Política Ambiental</h5>
+          <p>
+            Establecer el compromiso formal de la organización con el medio
+            ambiente.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-left">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h5>Planificación</h5>
+          <p>
+            Identificar aspectos ambientales, establecer objetivos y crear
+            programas.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-right">
+        <div class="step-number">5</div>
+        <div class="step-content">
+          <h5>Implementación</h5>
+          <p>
+            Ejecutar programas, capacitar personal, establecer procedimientos.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-left">
+        <div class="step-number">6</div>
+        <div class="step-content">
+          <h5>Seguimiento y Medición</h5>
+          <p>
+            Monitorear indicadores, realizar auditorías internas, evaluar
+            cumplimiento.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-right">
+        <div class="step-number">7</div>
+        <div class="step-content">
+          <h5>Revisión por la Dirección</h5>
+          <p>Evaluar el desempeño del SGA y tomar decisiones de mejora.</p>
+        </div>
+      </div>
+
+      <div class="step-card" data-aos="fade-left">
+        <div class="step-number">8</div>
+        <div class="step-content">
+          <h5>Certificación (Opcional)</h5>
+          <p>Obtener certificación ISO 14001 mediante auditoría externa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-sistema py-5">
+  <div class="container text-center text-white">
+    <h2 class="display-5 fw-bold mb-4" data-aos="fade-up">
+      Empresas Responsables, Planeta Sostenible
+    </h2>
+    <p class="lead mb-4" data-aos="fade-up" data-aos-delay="100">
+      Un Sistema de Gestión Ambiental no es solo un requisito, es una inversión
+      en el futuro.
+    </p>
+    <div
+      class="d-flex flex-wrap justify-content-center gap-3"
+      data-aos="fade-up"
+      data-aos-delay="200"
+    >
+      <a href="/tres-r" class="btn btn-custom-primary btn-lg">
+        <i class="bi bi-recycle me-2"></i>Conoce las 3 R
+      </a>
+      <a href="/futuro" class="btn btn-custom-outline-white btn-lg">
+        <i class="bi bi-tree-fill me-2"></i>Futuro del Planeta
+      </a>
+      <a href="/" class="btn btn-custom-outline-white btn-lg">
+        <i class="bi bi-house-fill me-2"></i>Volver al Inicio
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100,
+  });
+</script>
+
+{% endblock %}
